@@ -1,0 +1,24 @@
+{
+  "name": "uc5-guiada-01-ts-puro",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabrielalves12y-art/uc5-guiada-01-ts-puro.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/gabrielalves12y-art/uc5-guiada-01-ts-puro/issues"
+  },
+  "homepage": "https://github.com/gabrielalves12y-art/uc5-guiada-01-ts-puro#readme",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
